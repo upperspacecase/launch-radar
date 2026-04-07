@@ -1,0 +1,20 @@
+{
+  "chosen_id": "1sbdpwi",
+  "app_name": "launch_radar",
+  "summary": "A zero-budget launch planner for solo devs that finds the best Reddit communities, forums, and directories for their product, generates tailored organic marketing plans with post templates, and tracks outreach progress.",
+  "tech_stack": "Next.js 14 App Router, Tailwind CSS, shadcn/ui, localStorage for persistence",
+  "features": [
+    "Product profile wizard: enter name, description, target audience, and category to generate a marketing plan",
+    "Community finder: surfaces relevant subreddits, forums, Hacker News, Product Hunt, and niche directories matched to the product",
+    "Post template generator: creates non-spammy, value-first post drafts tailored to each community's culture and rules",
+    "30-day launch calendar: a day-by-day organic marketing checklist with specific actions and channels",
+    "Outreach tracker: kanban-style board to track which communities you've posted in, responses, and signups attributed",
+    "Exportable marketing playbook: download the full plan as a PDF or markdown file"
+  ],
+  "reasoning": "This post (85 comments, 32 upvotes) surfaces a universal pain point for solo founders: reaching first users with zero ad budget. The comments are full of people sharing fragmented tactics (Reddit, SEO, communities) but no single tool aggregates and operationalizes these strategies. Existing solutions are either expensive marketing suites aimed at funded startups or generic content calendars. A focused, free tool that turns 'post on Reddit' into a structured, trackable launch plan fills a clear gap. It's buildable as a static Next.js app with no backend, technically simple, and the target audience (indie hackers) is easy to reach on the same platforms the tool helps with.",
+  "subreddit": "startups",
+  "score": 32,
+  "num_comments": 85,
+  "url": "https://reddit.com/r/startups/comments/1sbdpwi/solodev_founders_how_are_you_actually_getting/",
+  "original_body": "Hi guys, I have a problem and i know most of solo developers have the same problem. I have lots of ideas on my mind that i found in podcast, X or people that i know. I bet they are useful, worth to try at least. But when i starting to planning or even when i just thinking about them i hit the same wall everytime. How the hell will i reach my first 1000 or even 100 user without spending a dime. Lets be real ads prices are too high. Espacially for me. My country has big inflation.\n\nI just want to "
+}
